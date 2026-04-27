@@ -1,0 +1,37 @@
+[
+  {
+    "id": "62c7b1cf-727c-460f-94ee-5fc728510055",
+    "name": "Vicki Mayer",
+    "phone": "272-390-6390",
+    "email": "George82@hotmail.com",
+    "job": "Corporate Operations Officer"
+  },
+  {
+    "id": "8d4464a5-c697-482f-ae70-176d599e8988",
+    "name": "Orin Mertz",
+    "phone": "765.261.4791 x913",
+    "email": "Alexander21@hotmail.com",
+    "job": "Corporate Interactions Developer"
+  },
+  {
+    "id": "9cbaf548-1742-4f38-88c6-f0c6758ee0ea",
+    "name": "Nicolas Green",
+    "phone": "820-889-1891",
+    "email": "Blaze.Murphy@yahoo.com",
+    "job": "Global Mobility Assistant"
+  },
+  {
+    "id": "cf4b0755-ea59-4ca5-926e-82f358e72624",
+    "name": "Mr. Leon Dicki",
+    "phone": "762-995-6786 x951",
+    "email": "Joy22@yahoo.com",
+    "job": "Legacy Integration Agent"
+  },
+  {
+    "id": "c86eb5cc-1b80-4732-a14c-bb4560211bb1",
+    "name": "Shad Lockman",
+    "phone": "(405) 761-3248 x2273",
+    "email": "Kaitlyn69@yahoo.com",
+    "job": "Human Branding Orchestrator"
+  }
+]
